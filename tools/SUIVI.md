@@ -16,11 +16,18 @@
 - Lignes 137 à 157 (du 18 janv. 12h15 au 25 janv. 2027 7h30) : 63 posts programmés (branche b0137)
 - Lignes 158 à 178 (du 25 janv. 12h15 au 1er fév. 2027 7h30) : 63 posts programmés (branche b0158)
 - Lignes 179 à 199 (du 1er fév. 12h15 au 8 fév. 2027 7h30) : 63 posts programmés (branche b0179)
+- Lignes 200 à 220 (du 8 fév. 12h15 au 15 fév. 2027 7h30) : 63 posts programmés (branche b0200)
 
 ## Méthode
 - Vidéos poussées sur une branche temporaire bNNNN, importées dans Social USB-C (uploadFromUrl), puis branche supprimée
 - media_all.json : numéro de ligne -> URL media.socialusbc.com
+- Boucle par semaine (21 lignes, index 0-based a..b) :
+  1. python3 todo.py a b mp4 (et txt) -> chemins T7 à copier (device_stage_files, 1 vidéo par appel, ~7 en parallèle ; les textes passent par 12)
+  2. python3 branch_push.py a b -> branche b{a+1:04d} poussée sur GitHub
+  3. uploadFromUrlTool sur https://raw.githubusercontent.com/etudiet/etudiet-promo/bNNNN/v/NNNN.mp4, ajouter les URL à media_all.json
+  4. python3 show.py a a+7 -> textes ; integrationSchedulePostTool 7 lignes (21 posts) par appel
+- IDs : TikTok cmx7kti3f006in04kr5zgry4s, Instagram cmx7ksxgd006gn04kou8lximt, YouTube cmx7kzrvr006kn04k4p7abe76
 
 ## Prochaine étape
-- Tout est programmé jusqu'à la ligne 199 incluse (8 fév. 2027 7h30), soit 597 posts
-- Reprendre à la ligne 200 (8 fév. 2027 12h15)
+- Tout est programmé jusqu'à la ligne 220 incluse (15 fév. 2027 7h30), soit 660 posts
+- Reprendre à la ligne 221 (15 fév. 2027 12h15), soit index 0-based 220
