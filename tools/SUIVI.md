@@ -25,6 +25,7 @@
 - Lignes 326 à 346 (du 22 mars 12h15 au 29 mars 2027 7h30) : 63 posts programmés (branche b0326)
 - Lignes 347 à 367 (du 29 mars 12h15 au 5 avril 2027 7h30) : 63 posts programmés (branche b0347)
 - Lignes 368 à 388 (du 5 avril 12h15 au 12 avril 2027 7h30) : 63 posts programmés (branche b0368 ; la 0386 a dû être réencodée, branche b0386r)
+- Lignes 389 à 409 (du 12 avril 12h15 au 19 avril 2027 7h30) : 63 posts programmés (branche b0389)
 
 ## Méthode
 - Vidéos poussées sur une branche temporaire bNNNN, importées dans Social USB-C (uploadFromUrl), puis branche supprimée
@@ -37,8 +38,8 @@
 - IDs : TikTok cmx7kti3f006in04kr5zgry4s, Instagram cmx7ksxgd006gn04kou8lximt, YouTube cmx7kzrvr006kn04k4p7abe76
 
 ## Prochaine étape
-- Tout est programmé jusqu'à la ligne 388 incluse (12 avril 2027 7h30), soit 1164 posts
-- Reprendre à la ligne 389 (12 avril 2027 12h15), soit index 0-based 388
+- Tout est programmé jusqu'à la ligne 409 incluse (19 avril 2027 7h30), soit 1227 posts
+- Reprendre à la ligne 410 (19 avril 2027 12h15), soit index 0-based 409
 
 
 ## Astuce
