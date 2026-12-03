@@ -21,6 +21,7 @@
 - Lignes 242 à 262 (du 22 fév. 12h15 au 1er mars 2027 7h30) : 63 posts programmés (branche b0242)
 - Lignes 263 à 283 (du 1er mars 12h15 au 8 mars 2027 7h30) : 63 posts programmés (branche b0263)
 - Lignes 284 à 304 (du 8 mars 12h15 au 15 mars 2027 7h30) : 63 posts programmés (branche b0284)
+- Lignes 305 à 325 (du 15 mars 12h15 au 22 mars 2027 7h30) : 63 posts programmés (branche b0305)
 
 ## Méthode
 - Vidéos poussées sur une branche temporaire bNNNN, importées dans Social USB-C (uploadFromUrl), puis branche supprimée
@@ -33,5 +34,5 @@
 - IDs : TikTok cmx7kti3f006in04kr5zgry4s, Instagram cmx7ksxgd006gn04kou8lximt, YouTube cmx7kzrvr006kn04k4p7abe76
 
 ## Prochaine étape
-- Tout est programmé jusqu'à la ligne 304 incluse (15 mars 2027 7h30), soit 912 posts
-- Reprendre à la ligne 305 (15 mars 2027 12h15), soit index 0-based 304
+- Tout est programmé jusqu'à la ligne 325 incluse (22 mars 2027 7h30), soit 975 posts
+- Reprendre à la ligne 326 (22 mars 2027 12h15), soit index 0-based 325
