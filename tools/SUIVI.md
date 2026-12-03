@@ -16,4 +16,5 @@
 - media_all.json : numéro de ligne -> URL media.socialusbc.com
 
 ## Prochaine étape
-- Ligne 85 (1er janv. 2027 7h30) et suivantes
+- Programmé jusqu'à la ligne 91 incluse (3 janv. 2027 7h30)
+- Vidéos déjà importées dans Social USB-C jusqu'à la ligne 112 (voir media_all.json) : il reste à créer les posts des lignes 92 à 112
