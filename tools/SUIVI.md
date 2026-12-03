@@ -13,11 +13,12 @@
 
 - Lignes 85 à 112 (du 1er au 10 janv. 2027, 7h30) : 84 posts programmés
 - Lignes 113 à 136 (du 10 janv. 12h15 au 18 janv. 2027 7h30) : 72 posts programmés (branche b0113)
+- Lignes 137 à 157 (du 18 janv. 12h15 au 25 janv. 2027 7h30) : 63 posts programmés (branche b0137)
 
 ## Méthode
 - Vidéos poussées sur une branche temporaire bNNNN, importées dans Social USB-C (uploadFromUrl), puis branche supprimée
 - media_all.json : numéro de ligne -> URL media.socialusbc.com
 
 ## Prochaine étape
-- Tout est programmé jusqu'à la ligne 136 incluse (18 janv. 2027 7h30), soit 408 posts
-- Reprendre à la ligne 137 (18 janv. 2027 12h15)
+- Tout est programmé jusqu'à la ligne 157 incluse (25 janv. 2027 7h30), soit 471 posts
+- Reprendre à la ligne 158 (25 janv. 2027 12h15)
