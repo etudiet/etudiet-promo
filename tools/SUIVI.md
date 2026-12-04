@@ -57,6 +57,7 @@
 - Lignes 998 à 1018 (du 1er novembre 12h15 au 8 novembre 2027 7h30) : 63 posts programmés (branche b0998, et b0998r pour 1011 réencodé)
 - Lignes 1019 à 1039 (du 8 novembre 12h15 au 15 novembre 2027 7h30) : 63 posts programmés (branche b1019, et b1019r pour 1023 réencodé)
 - Lignes 1040 à 1060 (du 15 novembre 12h15 au 22 novembre 2027 7h30) : 63 posts programmés (branche b1040, et b1040r pour 1040, 1053 réencodés)
+- Lignes 1061 à 1081 (du 22 novembre 12h15 au 29 novembre 2027 7h30) : 63 posts programmés (branche b1061, et b1061r pour 1069 réencodé)
 
 ## Méthode
 - Vidéos poussées sur une branche temporaire bNNNN, importées dans Social USB-C (uploadFromUrl), puis branche supprimée
@@ -69,8 +70,8 @@
 - IDs : TikTok cmx7kti3f006in04kr5zgry4s, Instagram cmx7ksxgd006gn04kou8lximt, YouTube cmx7kzrvr006kn04k4p7abe76
 
 ## Prochaine étape
-- Tout est programmé jusqu'à la ligne 1060 incluse (22 novembre 2027 7h30), soit 3180 posts
-- Reprendre à la ligne 1061 (22 novembre 2027 12h15), soit index 0-based 1060
+- Tout est programmé jusqu'à la ligne 1081 incluse (29 novembre 2027 7h30), soit 3243 posts
+- Reprendre à la ligne 1082 (29 novembre 2027 12h15), soit index 0-based 1081
 
 
 ## Astuce
