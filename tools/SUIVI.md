@@ -44,6 +44,7 @@
 - Lignes 725 à 745 (du 2 août 12h15 au 9 août 2027 7h30) : 63 posts programmés (branche b0725, et b0725r pour 0741 réencodé)
 - Lignes 746 à 766 (du 9 août 12h15 au 16 août 2027 7h30) : 63 posts programmés (branche b0746, et b0746r pour 0752 réencodé)
 - Lignes 767 à 787 (du 16 août 12h15 au 23 août 2027 7h30) : 63 posts programmés (branche b0767, et b0767r pour 0767 et 0786 réencodés)
+- Lignes 788 à 808 (du 23 août 12h15 au 30 août 2027 7h30) : 63 posts programmés (branche b0788, et b0788r pour 0797 réencodé)
 
 ## Méthode
 - Vidéos poussées sur une branche temporaire bNNNN, importées dans Social USB-C (uploadFromUrl), puis branche supprimée
@@ -56,11 +57,12 @@
 - IDs : TikTok cmx7kti3f006in04kr5zgry4s, Instagram cmx7ksxgd006gn04kou8lximt, YouTube cmx7kzrvr006kn04k4p7abe76
 
 ## Prochaine étape
-- Tout est programmé jusqu'à la ligne 787 incluse (23 août 2027 7h30), soit 2361 posts
-- Reprendre à la ligne 788 (23 août 2027 12h15), soit index 0-based 787
+- Tout est programmé jusqu'à la ligne 808 incluse (30 août 2027 7h30), soit 2424 posts
+- Reprendre à la ligne 809 (30 août 2027 12h15), soit index 0-based 808
 
 
 ## Astuce
+- Après chaque lot : `python3 cleanup.py a b` (libère l'espace disque : copies mp4 stagées, /tmp du lot, objets git).
 
 - Depuis le lot b0515 : après branch_push.py, lancer `python3 reenc.py a b`. Il réencode d'office toute vidéo de plus de 20 Mo et la pousse sur la branche b{a+1}r. Importer ces numéros depuis b{a+1}r au lieu de b{a+1}.
 - Si uploadFromUrlTool renvoie Bad Gateway en boucle sur une vidéo lourde (~28 Mo), la réencoder avec ffmpeg (libx264 veryfast crf 23, aac 128k, faststart), la pousser seule sur une branche bNNNNr, puis importer depuis cette URL.
