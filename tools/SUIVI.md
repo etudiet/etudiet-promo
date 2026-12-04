@@ -47,6 +47,7 @@
 - Lignes 788 à 808 (du 23 août 12h15 au 30 août 2027 7h30) : 63 posts programmés (branche b0788, et b0788r pour 0797 réencodé)
 - Lignes 809 à 829 (du 30 août 12h15 au 6 septembre 2027 7h30) : 63 posts programmés (branche b0809, et b0809r pour 0813 réencodé)
 - Lignes 830 à 850 (du 6 septembre 12h15 au 13 septembre 2027 7h30) : 63 posts programmés (branche b0830, et b0830r pour 0830, 0834, 0845 réencodés)
+- Lignes 851 à 871 (du 13 septembre 12h15 au 20 septembre 2027 7h30) : 63 posts programmés (branche b0851, et b0851r pour 0859 réencodé)
 
 ## Méthode
 - Vidéos poussées sur une branche temporaire bNNNN, importées dans Social USB-C (uploadFromUrl), puis branche supprimée
@@ -59,8 +60,8 @@
 - IDs : TikTok cmx7kti3f006in04kr5zgry4s, Instagram cmx7ksxgd006gn04kou8lximt, YouTube cmx7kzrvr006kn04k4p7abe76
 
 ## Prochaine étape
-- Tout est programmé jusqu'à la ligne 850 incluse (13 septembre 2027 7h30), soit 2550 posts
-- Reprendre à la ligne 851 (13 septembre 2027 12h15), soit index 0-based 850
+- Tout est programmé jusqu'à la ligne 871 incluse (20 septembre 2027 7h30), soit 2613 posts
+- Reprendre à la ligne 872 (20 septembre 2027 12h15), soit index 0-based 871
 
 
 ## Astuce
