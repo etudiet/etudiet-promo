@@ -18,13 +18,16 @@ def find(rel):
         p = UP + unicodedata.normalize(form, rel)
         if os.path.exists(p):
             return p
-    raise FileNotFoundError(rel)
+    return None
 
 
 done = []
 for i in range(a, b):
     r = row(i)
     src = find(r["mp4"])
+    if src is None:
+        print("absent", r["n"])
+        continue
     if os.path.getsize(src) <= LIMIT:
         continue
     out = f"{work}/v/{r['n']}.mp4"

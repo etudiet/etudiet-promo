@@ -32,6 +32,7 @@
 - Lignes 473 à 493 (du 10 mai 12h15 au 17 mai 2027 7h30) : 63 posts programmés (branche b0473)
 - Lignes 494 à 514 (du 17 mai 12h15 au 24 mai 2027 7h30) : 63 posts programmés (branche b0494, et b0504r pour le Quiz 31 réencodé d'office car 27,8 Mo)
 - Lignes 515 à 535 (du 24 mai 12h15 au 31 mai 2027 7h30) : 63 posts programmés (branche b0515, et b0515r pour 0518, 0524 et 0533 réencodés)
+- Lignes 536 à 556 (du 31 mai 12h15 au 7 juin 2027 7h30) : 54 posts programmés sur 63 (branche b0536). TROUS À COMBLER (vidéos pas encore récupérées, connexion lente) : 0551 Quiz 34 (5 juin 12h15), 0552 Cas 15 (5 juin 19h), 0555 Entretien 06 (6 juin 19h)
 
 ## Méthode
 - Vidéos poussées sur une branche temporaire bNNNN, importées dans Social USB-C (uploadFromUrl), puis branche supprimée
@@ -44,8 +45,8 @@
 - IDs : TikTok cmx7kti3f006in04kr5zgry4s, Instagram cmx7ksxgd006gn04kou8lximt, YouTube cmx7kzrvr006kn04k4p7abe76
 
 ## Prochaine étape
-- Tout est programmé jusqu'à la ligne 535 incluse (31 mai 2027 7h30), soit 1605 posts
-- Reprendre à la ligne 536 (31 mai 2027 12h15), soit index 0-based 535
+- Tout est programmé jusqu'à la ligne 556 incluse (7 juin 2027 7h30), soit 1659 posts (3 trous listés ci-dessus)
+- Reprendre à la ligne 557 (7 juin 2027 12h15), soit index 0-based 556
 
 
 ## Astuce
