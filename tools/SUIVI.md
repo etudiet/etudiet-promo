@@ -54,6 +54,7 @@
 - Lignes 935 à 955 (du 11 octobre 12h15 au 18 octobre 2027 7h30) : 63 posts programmés (branche b0935, et b0935r pour 0948 réencodé)
 - Lignes 956 à 976 (du 18 octobre 12h15 au 25 octobre 2027 7h30) : 63 posts programmés (branche b0956, et b0956r pour 0963 réencodé)
 - Lignes 977 à 997 (du 25 octobre 12h15 au 1er novembre 2027 7h30, passage à l'heure d'hiver géré) : 63 posts programmés (branche b0977, et b0977r pour 0980, 0990, 0995 réencodés)
+- Lignes 998 à 1018 (du 1er novembre 12h15 au 8 novembre 2027 7h30) : 63 posts programmés (branche b0998, et b0998r pour 1011 réencodé)
 
 ## Méthode
 - Vidéos poussées sur une branche temporaire bNNNN, importées dans Social USB-C (uploadFromUrl), puis branche supprimée
@@ -66,8 +67,8 @@
 - IDs : TikTok cmx7kti3f006in04kr5zgry4s, Instagram cmx7ksxgd006gn04kou8lximt, YouTube cmx7kzrvr006kn04k4p7abe76
 
 ## Prochaine étape
-- Tout est programmé jusqu'à la ligne 997 incluse (1er novembre 2027 7h30), soit 2991 posts
-- Reprendre à la ligne 998 (1er novembre 2027 12h15), soit index 0-based 997
+- Tout est programmé jusqu'à la ligne 1018 incluse (8 novembre 2027 7h30), soit 3054 posts
+- Reprendre à la ligne 1019 (8 novembre 2027 12h15), soit index 0-based 1018
 
 
 ## Astuce
