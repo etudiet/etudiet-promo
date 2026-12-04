@@ -34,6 +34,7 @@
 - Lignes 515 à 535 (du 24 mai 12h15 au 31 mai 2027 7h30) : 63 posts programmés (branche b0515, et b0515r pour 0518, 0524 et 0533 réencodés)
 - Lignes 536 à 556 (du 31 mai 12h15 au 7 juin 2027 7h30) : 63 posts programmés (branche b0536, et b0536s pour 0551, 0552 et 0555 récupérées en retard à cause d'une connexion lente)
 - Lignes 557 à 577 (du 7 juin 12h15 au 14 juin 2027 7h30) : 63 posts programmés (branche b0557, et b0557r pour 0575 réencodé)
+- Lignes 578 à 598 (du 14 juin 12h15 au 21 juin 2027 7h30) : 63 posts programmés (branche b0578, et b0578r pour 0584 réencodé)
 
 ## Méthode
 - Vidéos poussées sur une branche temporaire bNNNN, importées dans Social USB-C (uploadFromUrl), puis branche supprimée
@@ -46,8 +47,8 @@
 - IDs : TikTok cmx7kti3f006in04kr5zgry4s, Instagram cmx7ksxgd006gn04kou8lximt, YouTube cmx7kzrvr006kn04k4p7abe76
 
 ## Prochaine étape
-- Tout est programmé jusqu'à la ligne 577 incluse (14 juin 2027 7h30), soit 1731 posts
-- Reprendre à la ligne 578 (14 juin 2027 12h15), soit index 0-based 577
+- Tout est programmé jusqu'à la ligne 598 incluse (21 juin 2027 7h30), soit 1794 posts
+- Reprendre à la ligne 599 (21 juin 2027 12h15), soit index 0-based 598
 
 
 ## Astuce
